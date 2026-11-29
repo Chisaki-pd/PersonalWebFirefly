@@ -1,7 +1,7 @@
 ---
 title: Firefly 简单使用指南
-published: 2026-11-22
-pinned: true
+published: 1970-07-22
+pinned: false
 description: "如何使用 Firefly 博客模板。"
 image: "./guide/cover.avif"
 tags: ["Firefly", "博客", "Markdown", "指南"]
