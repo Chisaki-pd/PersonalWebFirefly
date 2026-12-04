@@ -3,7 +3,7 @@ title: 《天神乱漫 Happy Go Lucky！！》简体中文汉化补丁
 published: 2026-02-12
 slug: tehshinranmen_chs_translate
 description: 柚子社作品《天神乱漫 Happy Go Lucky！！》的中文本地化游戏补丁。
-image: ./bg.png
+image: ./bg.jpg
 tags: ["汉化","分享","Markdown"]
 category: 游戏简中汉化
 draft: false
@@ -85,6 +85,14 @@ draft: false
 补丁内置了“思源黑体M”字体，但默认不会以这个字体显示文本。为获得更好的游戏体验，请在“系统设定”中，点击“文本”选项卡，在文本框设置部分点击“选择字体”，选择“[内置]Noto Sans SC Medium”，点击“OK”，完成显示字体更改。
 
 ![安装5](./install5.png)
+
+## OP动画
+
+<iframe width="90%" height="410"
+  src="//player.bilibili.com/player.html?bvid=BV1hocezKEHt&p=1&autoplay=0"
+  scrolling="no" border="0" frameborder="no"
+  framespacing="0" allowfullscreen="true">
+</iframe>
 
 ## 历史汉化版本详情
 

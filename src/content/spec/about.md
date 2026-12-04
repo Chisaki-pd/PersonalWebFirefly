@@ -6,7 +6,12 @@
 
 本站为-List-的个人博客网站。
 
-我的建站初衷很简单——**分享一些实用教程，以及发布我的开源项目。**
+我的建站初衷很简单——**分享一些实用教程和工程项目。**
+
+本网站地址：[chisakiblog.dpdns.org](chisakiblog.dpdns.org)
+
+备用地址：[chisakiblog.cc.cd](chisakiblog.cc.cd)
+
 
 
 

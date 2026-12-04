@@ -48,7 +48,7 @@ export const siteConfig: SiteConfig = {
 	subtitle: "创作＆分享",
 
 	// 站点 URL
-	site_url: "https://chisakiblog.cc.cd",
+	site_url: "https://chisakiblog.dpdns.org",
 
 	// 站点描述
 	description:

@@ -72,6 +72,14 @@ Lump of sugar 是 [方糖社](https://lumpofsugar.co.jp) 的商标。
 
 【文本来源于touchgal】
 
+## OP动画
+
+<iframe width="90%" height="410"
+  src="//player.bilibili.com/player.html?bvid=BV1dEjA6yEvH&p=1&autoplay=0"
+  scrolling="no" border="0" frameborder="no"
+  framespacing="0" allowfullscreen="true">
+</iframe>
+
 ## License
 
 采用 The GNU Affero General Public License. AGPL v3 协议进行许可。
@@ -136,6 +144,7 @@ GNU AGPL 要求在派生作品中保留原始软件的许可证和源代码信�
 **注意，这可能会导致画面略有模糊。**
 
 ![安装4](./install4.png)
+
 
 ## 历史汉化版本详情
 
